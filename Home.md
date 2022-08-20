@@ -16,6 +16,9 @@ The Sketch for the sensor is programmed in the Arduino IDE. The following librar
 * The "DHT sensor library"
 Use the Arduino IDE Library Editor to install these libraries.
 
+To programm the NodeECU ESP8266 the following board must be installed and used from the Board library:
+* esp8266
+
 
 Siehe Software im GIT hier.
 
