@@ -10,6 +10,13 @@ NodeECU basierter Temperatursensor
 
 # Software
 ## WLAN-Sensor
+### Prerequesits
+The Sketch for the sensor is programmed in the Arduino IDE. The following libraries need to be installed in the IDE to programm the NodeECU / the DHT22 sensor:
+* Adafruid Unified Sensor
+* The "DHT sensor library"
+Use the Arduino IDE Library Editor to install these libraries.
+
+
 Siehe Software im GIT hier.
 
 ## Server
